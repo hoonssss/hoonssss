@@ -91,7 +91,10 @@ AI 도구(GPT, Claude 등)를 적극 활용하되,
 - 유통업 판매자 대상 실사용 서비스
 🔗 https://inventory-management-orcin-nine-96.vercel.app/
 
----
+### 토스포스 매출분석기 
+- **직접 기획·개발한 웹 서비스**
+- 토스포스 API 연결 분석 || 토스포스 Excel 파일 업로드
+🔗 https://tosspos-ala.vercel.app/
 
 ## Contact
 - 📧 Email  
